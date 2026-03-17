@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Contact Cards</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 320px;
+      padding: 20px;
+      animation: slideIn 1.5s ease;
+    }
+
+    .card h2 {
+      text-align: center;
+      color: #444;
+      margin-bottom: 20px;
+      animation: glow 2s infinite;
+    }
+
+    .info {
+      margin: 10px 0;
+      padding: 10px;
+      border-left: 4px solid #fcb69f;
+      background: #f9f9f9;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .info:hover {
+      transform: scale(1.05);
+      background: #ffe5d9;
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes glow {
+      0% { color: #444; }
+      50% { color: #fcb69f; }
+      100% { color: #444; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- First Member -->
+    <div class="card">
+      <h2>Mohini Gidhade</h2>
+      <div class="info"><strong>Name Code:</strong> Mohini Gidhade</div>
+      <div class="info"><strong>Enrollment Number:</strong> 2506057</div>
+      <div class="info"><strong>Email:</strong> mohinigidhade@gmail,com</div>
+      <div class="info"><strong>Mobile:</strong> +91 9876543210</div>
+      <div class="info"><strong>Home Address:</strong> Latur</div>
+      <div class="info"><strong>College Name:</strong> Government Polytechnic Pune</div>
+      <div class="info"><strong>College Address:</strong> shivajinagar pune</div>
+    </div>
+
+    <!-- Second Member -->
+    <div class="card">
+      <h2>Mohini Ghare</h2>
+      <div class="info"><strong>Name Code:</strong> Mohini Ghare</div>
+      <div class="info"><strong>Enrollment Number:</strong> 2506053</div>
+      <div class="info"><strong>Email:</strong> mohinighare@gmail.com</div>
+      <div class="info"><strong>Mobile:</strong> +91 9876543211</div>
+      <div class="info"><strong>Home Address:</strong> Latur </div>
+      <div class="info"><strong>College Name:</strong> Government Polytechnic Pune</div>
+      <div class="info"><strong>College Address:</strong> Shivajinagar, Pune</div>
+    </div>
+  </div>
+</body>
+</html>

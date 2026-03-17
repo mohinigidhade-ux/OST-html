@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Mohini Gidhade & Mohini Ghare</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+    }
+
+    h1, h2, h3 {
+      margin: 10px 0;
+    }
+
+    .about, .projects {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .member {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      width: 70%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .member h3 {
+      color: #2575fc;
+    }
+
+    .member p {
+      line-height: 1.6;
+    }
+
+    .project-card {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      width: 60%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+
+    /* Animations */
+    .fade-in {
+      animation: fadeIn 2s ease-in;
+    }
+
+    .slide-in {
+      animation: slideIn 2s ease-out;
+    }
+
+    .zoom:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideIn {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="fade-in">Welcome to Our Portfolio</h1>
+    <p class="slide-in">We are Mohini Gidhade & Mohini Ghare</p>
+  </header>
+
+  <section class="about">
+    <h2>About Us</h2>
+
+    <div class="member zoom">
+      <h3>Mohini Gidhade</h3>
+      <p>
+        I am a <strong>Diploma Computer Engineering student (First Year)</strong> with a strong interest in web development, 
+        programming, and creative design. My focus is on learning modern technologies such as HTML, CSS, JavaScript, 
+        and exploring how animations can enhance user experience. I enjoy solving problems, building responsive layouts, 
+        and continuously improving my technical skills.
+      </p>
+      <p>
+        My goal is to become a skilled software developer and contribute to innovative projects that make a difference. 
+        I believe in teamwork, dedication, and lifelong learning.
+      </p>
+    </div>
+
+    <div class="member zoom">
+      <h3>Mohini Ghare</h3>
+      <p>
+        I am also a <strong>Diploma Computer Engineering student (First Year)</strong> with a passion for coding, 
+        design, and creating interactive applications. I am currently learning front-end technologies and 
+        experimenting with animations to make websites more engaging. I enjoy working on creative projects 
+        and exploring new tools that help me grow as a developer.
+      </p>
+      <p>
+        My ambition is to specialize in software engineering and contribute to projects that combine creativity 
+        with technology. I value collaboration, innovation, and continuous self-improvement.
+      </p>
+    </div>
+  </section>
+
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="project-card zoom">
+      <h3>Project One</h3>
+      <p>Description of the project goes here.</p>
+    </div>
+    <div class="project-card zoom">
+      <h3>Project Two</h3>
+      <p>Description of the project goes here.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Mohini Gidhade & Mohini Ghare</p>
+  </footer>
+</body>
+</html>
